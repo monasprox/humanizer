@@ -9,6 +9,31 @@ quota for passive voice, hedges, sentence lengths, transitions, or personal
 pronouns. Those measurements can reveal a passage worth rereading; they cannot
 decide whether the passage is right for its meaning, author, field, or audience.
 
+## Fidelity before fluency
+
+Follow the rewrite scope in SKILL.md. The source is the object to edit, not
+evidence of independently verified facts. In strict and editorial modes, preserve
+the author's assertions even when their style is inflated; remove empty rhetoric
+only when doing so does not erase a quantity, degree, comparison, stance or
+rhetorical purpose. When evidence is missing, keep the attribution or original
+confidence and flag a material concern separately instead of inserting your own
+more plausible story. Do not introduce blanket skepticism or cautious wording
+merely because it sounds more credible.
+
+Use a lightweight source-to-draft mapping when the passage contains more than a
+few claims:
+
+- Anchor: the entity or event, claim, qualifier, attribution and protected span.
+- Coverage: where the claim appears in the draft, with its original scope.
+- Reverse check: identify draft claims that have no source counterpart. Remove
+  them unless the user explicitly authorized new content.
+
+A rewrite is not a summary. Length can change to remove actual redundancy, not
+to make an arbitrary word target. A list can become prose in editorial mode,
+but each item and distinction still needs a counterpart. Keep meaningful
+headings, list structure, quotations and technical labels in strict mode unless
+the user requests a different format.
+
 ## Strong patterns
 
 Edit these on one clear occurrence unless the context makes them useful.
@@ -61,6 +86,62 @@ These matter when several appear together or one is repeated.
 - documentation that narrates the previous draft instead of the current behavior;
 - replies that re-explain shared context before reaching the decision.
 
+## Vietnamese prose: look beyond translated AI vocabulary
+
+Use idiomatic contemporary Vietnamese suited to the intended publication, field
+and reader. For journalism, preserve named sources, reporting verbs, exact
+figures and distinctions between a source's statement and the writer's view.
+For technical prose, keep terms the audience needs, including English labels
+and acronyms. For personal essays, preserve the author's deliberate emphasis
+and irregularity. Do not import chat address, filler particles or the
+assistant's own opinion into an article.
+
+Look for recurrent structures rather than individual forbidden words:
+
+- Inflated openings: "trước làn sóng ...", "trong bối cảnh ...", "đánh dấu bước
+  chuyển mình", "mở ra kỷ nguyên mới". State the actual event or claim directly
+  when that communicates the same thing.
+- Default contrast: "không chỉ ... mà còn ...", "không nhất thiết ... nhưng ...",
+  "không nằm ở ... mà ở ...", "câu hỏi không còn là ... mà là ...". Keep these
+  when the contrast genuinely matters, not as a universal paragraph shape.
+- Generic bridges: "sự thay đổi ấy", "câu chuyện ở đây", "điều đáng quan tâm
+  hơn là", "trường hợp ... cho thấy mọi chuyện không nhất thiết ...". Prefer
+  an actual relationship between adjacent ideas; often no bridge is needed.
+- Manufactured endings: a new lesson, a vague "giá trị thực/bền vững", a
+  motivational question, or the same "chọn bài toán, thử nghiệm, đo hiệu quả,
+  mở rộng" prescription appended to unrelated texts. Preserve advice or a
+  rhetorical question when it is the author's own point; otherwise do not add it.
+- Calqued or overloaded phrasing: excessive "việc ...", noun chains, empty
+  "giúp nâng cao ...", repeated topic restatement. Choose a clear subject and
+  action already present in the source.
+
+Examples (illustrative, not reusable templates):
+
+> Trước áp lực cạnh tranh khốc liệt, công ty cho biết năng suất đã tăng hơn 20%
+> sau khi đưa AI vào khâu điều phối.
+
+Possible edit:
+
+> Công ty cho biết áp lực cạnh tranh gay gắt khiến họ đưa AI vào khâu điều phối.
+> Năng suất sau đó tăng hơn 20%, theo công ty.
+
+The number, attribution, intensity and chronology survive. Do not convert
+"tăng hơn 20%" to "cải thiện đáng kể", or imply a causal study was conducted.
+
+> Việc ứng dụng AI vẫn khiến nhiều lãnh đạo e dè.
+
+Possible edit:
+
+> Nhiều lãnh đạo vẫn e dè khi ứng dụng AI.
+
+Do not add that they lack money, staff or an implementation plan: none of those
+reasons appears in the source.
+
+Across consecutive rewrites of the same genre, reread available recent outputs
+for recycled openings, transitions, contrasts and closing sentences. Change
+them only when the current passage supports a better structure. If past
+outputs are unavailable, do not claim a cross-document check.
+
 ## Vary rhythm through meaning, not random edits
 
 Natural rhythm often changes because the writer is doing different things:
@@ -83,8 +164,10 @@ text appear thoughtful or human.
 - Qualify the smallest claim whose evidence is incomplete.
 - In academic writing, follow the target field's conventions and distinguish
   results from interpretation.
-- When a missing fact can be checked, check it instead of surrounding it with
-  vague uncertainty.
+- When the requested task includes factual verification, check an accessible
+  source instead of surrounding the claim with vague uncertainty. In a pure
+  rewrite, preserve the source's own uncertainty and attribution; do not
+  silently change its factual content.
 - Do not add filler, hesitation, or competing viewpoints without a reason in the
   source, evidence, or task.
 
@@ -126,4 +209,9 @@ Do not add first-person reactions, memories, preferences, or experiences just be
 7. Read for rhythm. Keep variation that serves meaning; remove variation
    manufactured to display personality.
 
-The final version should preserve semantic content and epistemic status. Shortening is allowed when it removes repetition, filler, or unsupported significance.
+Before release, repeat the mapping in both directions. A stylistically stronger
+draft that loses a distinct claim, changes its scope or attribution, or invents a
+conclusion fails in strict and editorial mode. Revise the affected passage and
+check again. Shortening is allowed for genuine repetition or filler; do not
+remove a substantive claim under the label of unsupported significance. A
+material factual concern may be flagged separately, not silently edited away.

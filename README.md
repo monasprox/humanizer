@@ -23,8 +23,12 @@ phương ngữ và văn phong nhắn tin.
   dấu hiệu bề mặt.
 - Dùng dataset và công cụ NLP đúng vai trò; tần suất trong corpus không quyết
   định một người nên nói thế nào.
-- Khi sửa văn bản, giữ nguyên dữ kiện, số liệu, trích dẫn, thuật ngữ, đường dẫn
-  và mức độ chắc chắn.
+- Khi sửa văn bản, mặc định chỉ chỉnh cách diễn đạt. Giữ nguyên dữ kiện, số liệu,
+  trích dẫn, thuật ngữ, phạm vi, nguồn phát biểu, quan điểm và mức độ chắc chắn.
+- Tách giọng văn của tác giả khỏi vai trò hội thoại của agent. Không tự thêm
+  nguyên nhân, lời khuyên, ví dụ hay kết luận khi chỉ được yêu cầu viết lại.
+- Kiểm tra hai chiều giữa bản gốc và bản mới: không mất ý, không phát sinh ý
+  ngoài phạm vi cho phép; tránh lặp khuôn mở bài, chuyển đoạn và kết bài.
 - Không phục vụ mục tiêu qua mặt công cụ phát hiện AI hay giả làm một người có
   thật.
 
@@ -37,7 +41,8 @@ humanizer/
 ├── agents/
 │   └── openai.yaml
 ├── evals/
-│   └── behavior-cases.md
+│   ├── behavior-cases.md
+│   └── prose-regression.md
 └── references/
     ├── conversation-grounding.md
     ├── operational-voice.md
@@ -83,10 +88,27 @@ Use $humanizer to rewrite this passage for its actual reader.
 Dùng $humanizer để trả lời đoạn hội thoại này theo đúng quan hệ và diễn tiến.
 ```
 
+## Chế độ sửa văn bản
+
+| Chế độ | Phạm vi |
+| --- | --- |
+| Strict (mặc định) | Chỉnh cách viết, giữ nguyên ý, giọng, dữ kiện và cấu trúc có ý nghĩa. |
+| Editorial | Khi được yêu cầu, tổ chức lại bố cục, tiêu đề và hình thức nhưng vẫn bảo toàn nội dung. |
+| Deep rewrite | Chỉ khi người dùng yêu cầu phát triển ý, phân tích hoặc thay đổi nội dung; không bịa dữ kiện. |
+
+Ví dụ: "Dùng $humanizer viết lại cho tự nhiên" chọn Strict, không cần hỏi thêm.
+"Biên tập thành bài báo" có thể chọn Editorial. Yêu cầu giữ giọng tác giả,
+đổi đối tượng độc giả hay mức độ trang trọng là tùy chọn phong cách trong từng
+chế độ, không mặc nhiên cho phép bổ sung nội dung. Nếu phát hiện dữ kiện đáng
+ngờ có ảnh hưởng đáng kể, ghi chú riêng, không âm thầm xóa hoặc sửa dữ kiện.
+
 ## Kiểm tra
 
-Repo hiện có 80 ca hành vi trong `evals/behavior-cases.md`. Các ca kiểm tra quyết
-định và thuộc tính đầu ra, không ép agent học thuộc một câu trả lời.
+Repo có 80 ca hành vi trong `evals/behavior-cases.md` và 12 tình huống cụ thể
+trong `evals/prose-regression.md`. Các ca kiểm tra quyết định và thuộc tính đầu
+ra, không ép agent học thuộc một câu trả lời. Bộ prose regression quy định cách
+so sánh cùng model, kiểm tra mất ý/thêm ý, chất lượng tiếng Việt và lặp khuôn
+giữa nhiều bản viết. Đây là bộ ca kiểm thử, không phải báo cáo kết quả đã chạy.
 
 Với Codex SDK đã cài, có thể chạy validator đi kèm `skill-creator`:
 
@@ -94,7 +116,7 @@ Với Codex SDK đã cài, có thể chạy validator đi kèm `skill-creator`:
 quick_validate.py <đường-dẫn-tới-repo>
 ```
 
-Phiên bản hiện tại: **0.7.0**.
+Phiên bản hiện tại: **0.8.0**.
 
 ## Giấy phép
 
