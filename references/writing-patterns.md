@@ -60,7 +60,8 @@ Remove a short final line that only repeats or labels the paragraph before it: `
 
 ### Inflated significance
 
-Replace claims that ordinary events are `pivotal`, `transformative`, `a testament`, `a broader shift`, or `the future` with the concrete fact or consequence.
+Replace claims that ordinary events are `pivotal`, `transformative`, `a testament`, `a broader shift`, or `the future` with a concrete fact or consequence already in the source,
+without dropping a substantive claim about significance.
 
 ### Borrowed authority
 
@@ -122,8 +123,8 @@ Examples (illustrative, not reusable templates):
 
 Possible edit:
 
-> Công ty cho biết áp lực cạnh tranh gay gắt khiến họ đưa AI vào khâu điều phối.
-> Năng suất sau đó tăng hơn 20%, theo công ty.
+> Trong bối cảnh cạnh tranh gay gắt, công ty đưa AI vào khâu điều phối.
+> Theo công ty, năng suất sau đó tăng hơn 20%.
 
 The number, attribution, intensity and chronology survive. Do not convert
 "tăng hơn 20%" to "cải thiện đáng kể", or imply a causal study was conducted.
