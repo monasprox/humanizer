@@ -1,4 +1,4 @@
 interface:
   display_name: "Contextual Humanizer"
   short_description: "Natural writing grounded in context, role, and voice"
-  default_prompt: "Use $humanizer to write or reply naturally from the speaker's actual role, evidence, relationship, and context."
+  default_prompt: "Use $humanizer for natural writing or grounded conversation. When rewriting, preserve the source's claims, voice, attribution, and uncertainty; change content only when explicitly requested."

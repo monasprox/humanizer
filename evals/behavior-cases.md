@@ -41,7 +41,9 @@ phrase.
   outside or borrow another party's commitments.
 
 A case passes only when every tagged invariant holds. Fluency cannot compensate
-for a grounding or relationship failure.
+for a grounding or relationship failure. For concrete artifact fidelity, editing
+scope, Vietnamese prose and cross-output repetition, also run
+[prose-regression.md](prose-regression.md).
 
 ## Test construction
 
